@@ -13,5 +13,5 @@ public class cstarflowers {
 }
 
 ```
-View my portfolio: https://github.com/cstarflowers/portfolio
+View my portfolio: https://cstarflowers.github.io/portfolio/
 
